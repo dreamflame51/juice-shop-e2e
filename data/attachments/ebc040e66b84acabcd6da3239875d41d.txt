@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Johnnie Trantow","cardNum":4204995883631111,"expMonth":11,"expYear":2088,"UserId":25,"updatedAt":"2026-11-29T09:34:08.549Z","createdAt":"2026-11-29T09:34:08.549Z"}}

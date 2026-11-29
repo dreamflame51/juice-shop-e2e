@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Silvia Howell","mobileNum":6127929991,"zipCode":"82295","streetAddress":"49244 Jedediah Divide","city":"Detroit","state":"Missouri","country":"Bahrain","UserId":25,"updatedAt":"2026-11-29T09:34:08.539Z","createdAt":"2026-11-29T09:34:08.539Z"}}

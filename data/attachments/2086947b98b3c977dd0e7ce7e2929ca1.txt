@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Susie Lehner","mobileNum":3217441003,"zipCode":"75326","streetAddress":"24766 Muller Crossroad","city":"San Leandro","state":"Indiana","country":"Lebanon","UserId":28,"updatedAt":"2026-11-29T09:34:26.570Z","createdAt":"2026-11-29T09:34:26.570Z"}}

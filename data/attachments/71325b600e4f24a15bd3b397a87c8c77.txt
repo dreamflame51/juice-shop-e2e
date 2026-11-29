@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Lucas Maggio","mobileNum":188835072,"zipCode":"38910","streetAddress":"7120 Crooks Wells","city":"Nienowton","state":"Florida","country":"Mexico","UserId":22,"updatedAt":"2026-11-29T09:34:17.987Z","createdAt":"2026-11-29T09:34:17.987Z"}}

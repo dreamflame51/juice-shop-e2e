@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Spencer Abbott","mobileNum":8215399224,"zipCode":"59054","streetAddress":"368 Jefferson Street","city":"Saginaw","state":"Mississippi","country":"Cyprus","UserId":24,"updatedAt":"2026-11-29T09:34:08.533Z","createdAt":"2026-11-29T09:34:08.533Z"}}
