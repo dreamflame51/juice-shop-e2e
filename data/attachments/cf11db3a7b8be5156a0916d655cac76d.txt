@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Marion Roberts","mobileNum":4399058165,"zipCode":"35605","streetAddress":"365 Marquise Mall","city":"North Darlene","state":"Texas","country":"United States Minor Outlying Islands","UserId":25,"updatedAt":"2026-11-30T10:43:08.863Z","createdAt":"2026-11-30T10:43:08.863Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Barry Braun","mobileNum":2115001042,"zipCode":"61678","streetAddress":"736 Schmitt Mews","city":"Sedrickside","state":"Mississippi","country":"Trinidad and Tobago","UserId":22,"updatedAt":"2026-11-30T10:43:04.302Z","createdAt":"2026-11-30T10:43:04.302Z"}}

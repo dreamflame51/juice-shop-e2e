@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Mr. Benny Mueller","mobileNum":3547544886,"zipCode":"14427","streetAddress":"859 Hortense Streets","city":"East Madge","state":"North Carolina","country":"Portugal","UserId":24,"updatedAt":"2026-11-30T10:43:08.857Z","createdAt":"2026-11-30T10:43:08.857Z"}}

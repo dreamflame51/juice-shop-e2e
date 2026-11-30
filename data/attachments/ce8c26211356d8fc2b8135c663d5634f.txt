@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Dr. Christopher Haley","cardNum":4019288533321111,"expMonth":8,"expYear":2092,"UserId":24,"updatedAt":"2026-11-30T10:43:08.868Z","createdAt":"2026-11-30T10:43:08.868Z"}}

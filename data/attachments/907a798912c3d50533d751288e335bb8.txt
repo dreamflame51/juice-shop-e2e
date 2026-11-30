@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Carla Schroeder","mobileNum":406110367,"zipCode":"00064","streetAddress":"34504 Martin Luther King Jr Boulevard","city":"East Adriannatown","state":"New Hampshire","country":"Iceland","UserId":28,"updatedAt":"2026-11-30T10:43:14.445Z","createdAt":"2026-11-30T10:43:14.445Z"}}
