@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":25,"email":"suzanne_oconner.r1lbykoo@e2e.test","updatedAt":"2026-12-01T18:12:11.591Z","createdAt":"2026-12-01T18:12:11.591Z","deletedAt":null}}

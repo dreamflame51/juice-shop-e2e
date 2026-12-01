@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"kelvin_nolan49.ursqji9d@e2e.test","updatedAt":"2026-12-01T18:12:05.782Z","createdAt":"2026-12-01T18:12:05.782Z","deletedAt":null}}

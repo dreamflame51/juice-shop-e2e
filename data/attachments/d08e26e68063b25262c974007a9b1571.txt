@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Verna Walter","mobileNum":9535645415,"zipCode":"38250","streetAddress":"27313 Jewel Branch","city":"Fort Angiestead","state":"Connecticut","country":"Poland","UserId":25,"updatedAt":"2026-12-01T18:16:05.470Z","createdAt":"2026-12-01T18:16:05.470Z"}}

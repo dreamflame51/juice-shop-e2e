@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Laurence Cronin","cardNum":4871128969271111,"expMonth":12,"expYear":2099,"UserId":25,"updatedAt":"2026-12-01T18:16:05.478Z","createdAt":"2026-12-01T18:16:05.478Z"}}

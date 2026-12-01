@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Alan Cremin","cardNum":4460428360601111,"expMonth":5,"expYear":2095,"UserId":28,"updatedAt":"2026-12-01T18:12:11.793Z","createdAt":"2026-12-01T18:12:11.793Z"}}

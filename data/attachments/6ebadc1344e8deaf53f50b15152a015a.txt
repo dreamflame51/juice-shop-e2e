@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Gerald Grant","mobileNum":2549869257,"zipCode":"50896","streetAddress":"519 Eloisa Freeway","city":"East Kellieport","state":"Oregon","country":"Togo","UserId":24,"updatedAt":"2026-12-01T18:16:05.466Z","createdAt":"2026-12-01T18:16:05.466Z"}}
