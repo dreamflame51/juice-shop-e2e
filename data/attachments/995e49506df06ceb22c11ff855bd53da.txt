@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Alexis Hayes","mobileNum":652507080,"zipCode":"67239","streetAddress":"627 Armstrong Plain","city":"Cristburgh","state":"Delaware","country":"Northern Mariana Islands","UserId":24,"updatedAt":"2026-12-02T23:28:32.991Z","createdAt":"2026-12-02T23:28:32.991Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Wilfred Kozey","mobileNum":3789019437,"zipCode":"13934","streetAddress":"326 Ernser Manors","city":"Lake Zechariahton","state":"Connecticut","country":"Burkina Faso","UserId":25,"updatedAt":"2026-12-02T23:28:32.955Z","createdAt":"2026-12-02T23:28:32.955Z"}}

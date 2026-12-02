@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"kacey.lehner-adams.csdu1zve@e2e.test","updatedAt":"2026-12-02T23:28:51.256Z","createdAt":"2026-12-02T23:28:51.256Z","deletedAt":null}}

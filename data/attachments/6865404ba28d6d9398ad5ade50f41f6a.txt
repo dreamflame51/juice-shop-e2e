@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Todd Greenholt","mobileNum":2008188702,"zipCode":"23326","streetAddress":"2786 Manor Drive","city":"Mariannehaven","state":"New Mexico","country":"Afghanistan","UserId":27,"updatedAt":"2026-12-02T23:28:51.650Z","createdAt":"2026-12-02T23:28:51.650Z"}}

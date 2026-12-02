@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"randi_kreiger8.kiyqd4dj@e2e.test","updatedAt":"2026-12-02T23:28:27.711Z","createdAt":"2026-12-02T23:28:27.711Z","deletedAt":null}}
