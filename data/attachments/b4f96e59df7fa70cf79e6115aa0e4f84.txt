@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Eula Howe","mobileNum":7738473171,"zipCode":"58789","streetAddress":"909 Homenick Burgs","city":"Lake Berneice","state":"Missouri","country":"South Sudan","UserId":25,"updatedAt":"2026-12-04T02:38:34.270Z","createdAt":"2026-12-04T02:38:34.270Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Orville Osinski","mobileNum":8359749096,"zipCode":"55062","streetAddress":"747 Quarry Lane","city":"Rhettport","state":"Vermont","country":"Russian Federation","UserId":23,"updatedAt":"2026-12-04T02:37:40.404Z","createdAt":"2026-12-04T02:37:40.404Z"}}

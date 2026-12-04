@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Kelly Hermiston IV","cardNum":4888315932381111,"expMonth":1,"expYear":2089,"UserId":25,"updatedAt":"2026-12-04T02:38:34.277Z","createdAt":"2026-12-04T02:38:34.277Z"}}

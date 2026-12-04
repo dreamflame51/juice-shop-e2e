@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Mike Lueilwitz-Roberts","cardNum":4075859528391111,"expMonth":12,"expYear":2083,"UserId":23,"updatedAt":"2026-12-04T02:37:40.417Z","createdAt":"2026-12-04T02:37:40.417Z"}}
