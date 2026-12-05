@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Merle Kulas","mobileNum":1584081040,"zipCode":"73644","streetAddress":"48663 Rau Court","city":"Charlenefurt","state":"Wisconsin","country":"Democratic Republic of the Congo","UserId":23,"updatedAt":"2026-12-05T09:55:02.665Z","createdAt":"2026-12-05T09:55:02.665Z"}}

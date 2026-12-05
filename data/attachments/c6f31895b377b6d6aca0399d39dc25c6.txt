@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Bessie Gulgowski","cardNum":4361597299581111,"expMonth":10,"expYear":2088,"UserId":23,"updatedAt":"2026-12-05T09:55:02.672Z","createdAt":"2026-12-05T09:55:02.672Z"}}

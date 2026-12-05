@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Dianne Welch","mobileNum":8717255380,"zipCode":"46363","streetAddress":"77803 Park Drive","city":"Thompsonfurt","state":"Texas","country":"Belgium","UserId":25,"updatedAt":"2026-12-05T09:55:03.252Z","createdAt":"2026-12-05T09:55:03.252Z"}}
