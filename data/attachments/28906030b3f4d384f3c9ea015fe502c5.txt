@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Sandra Ziemann","mobileNum":6178821285,"zipCode":"62076","streetAddress":"314 Meadow View","city":"Sandy Springs","state":"Washington","country":"Jordan","UserId":25,"updatedAt":"2026-12-06T09:34:24.168Z","createdAt":"2026-12-06T09:34:24.168Z"}}

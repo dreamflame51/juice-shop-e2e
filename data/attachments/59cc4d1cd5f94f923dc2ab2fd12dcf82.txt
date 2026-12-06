@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Blanca Feil","cardNum":4703885292521111,"expMonth":9,"expYear":2085,"UserId":23,"updatedAt":"2026-12-06T09:34:42.764Z","createdAt":"2026-12-06T09:34:42.764Z"}}

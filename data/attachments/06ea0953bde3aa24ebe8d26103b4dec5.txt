@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Shirley Thiel","mobileNum":1458329990,"zipCode":"65014","streetAddress":"865 W South Street","city":"North Davincester","state":"Michigan","country":"Moldova","UserId":23,"updatedAt":"2026-12-06T09:34:42.745Z","createdAt":"2026-12-06T09:34:42.745Z"}}

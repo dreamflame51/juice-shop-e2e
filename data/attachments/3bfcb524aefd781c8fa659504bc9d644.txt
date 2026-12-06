@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Dominick VonRueden","cardNum":4672439184101111,"expMonth":5,"expYear":2084,"UserId":25,"updatedAt":"2026-12-06T09:34:24.174Z","createdAt":"2026-12-06T09:34:24.174Z"}}

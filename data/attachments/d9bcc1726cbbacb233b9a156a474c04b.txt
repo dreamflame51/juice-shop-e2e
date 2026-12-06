@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Wade Johnston","mobileNum":2424785558,"zipCode":"94125","streetAddress":"532 Park Lane","city":"New Garrettville","state":"California","country":"Cyprus","UserId":28,"updatedAt":"2026-12-06T09:34:34.014Z","createdAt":"2026-12-06T09:34:34.014Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Rachael Emmerich DDS","mobileNum":8387040224,"zipCode":"08496","streetAddress":"300 The Orchard","city":"Missoula","state":"Vermont","country":"United States of America","UserId":24,"updatedAt":"2026-12-06T09:34:24.202Z","createdAt":"2026-12-06T09:34:24.202Z"}}
