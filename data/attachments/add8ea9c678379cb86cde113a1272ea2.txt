@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Willie Conroy PhD","mobileNum":5822019326,"zipCode":"42979","streetAddress":"7820 Gilda Spur","city":"New Brunswick","state":"Nebraska","country":"Hungary","UserId":28,"updatedAt":"2026-12-07T10:38:09.619Z","createdAt":"2026-12-07T10:38:09.619Z"}}

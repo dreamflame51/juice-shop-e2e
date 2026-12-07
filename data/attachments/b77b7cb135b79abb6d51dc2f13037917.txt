@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Rachael Morar","mobileNum":9526146923,"zipCode":"86051","streetAddress":"298 Jayde Mews","city":"Toniland","state":"Pennsylvania","country":"Romania","UserId":25,"updatedAt":"2026-12-07T10:38:25.559Z","createdAt":"2026-12-07T10:38:25.559Z"}}

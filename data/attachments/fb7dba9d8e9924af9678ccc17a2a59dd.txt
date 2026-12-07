@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Nicole Schaefer IV","cardNum":4471646687241111,"expMonth":7,"expYear":2088,"UserId":23,"updatedAt":"2026-12-07T10:38:34.059Z","createdAt":"2026-12-07T10:38:34.059Z"}}
