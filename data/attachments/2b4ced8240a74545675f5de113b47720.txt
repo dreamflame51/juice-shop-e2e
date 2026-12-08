@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Elbert Lebsack","mobileNum":5201530600,"zipCode":"64606","streetAddress":"313 Addison Lakes","city":"North Yadiramouth","state":"Minnesota","country":"French Guiana","UserId":23,"updatedAt":"2026-12-08T12:30:46.156Z","createdAt":"2026-12-08T12:30:46.156Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Roxanne Emmerich","mobileNum":2316274313,"zipCode":"60769","streetAddress":"940 The Ridings","city":"East Emmettberg","state":"Texas","country":"Azerbaijan","UserId":24,"updatedAt":"2026-12-08T12:30:54.483Z","createdAt":"2026-12-08T12:30:54.483Z"}}

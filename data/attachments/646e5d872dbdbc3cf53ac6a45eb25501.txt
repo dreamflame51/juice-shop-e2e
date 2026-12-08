@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"lynn_senger22.p5wdzkss@e2e.test","updatedAt":"2026-12-08T12:30:42.974Z","createdAt":"2026-12-08T12:30:42.974Z","deletedAt":null}}

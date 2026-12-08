@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Ms. Viola Bins","mobileNum":7982616867,"zipCode":"62155","streetAddress":"2130 Stephania Falls","city":"Tomaston","state":"Nevada","country":"Hong Kong","UserId":25,"updatedAt":"2026-12-08T12:30:54.489Z","createdAt":"2026-12-08T12:30:54.489Z"}}

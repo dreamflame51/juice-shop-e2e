@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"antonetta84.9gpgm6q4@e2e.test","updatedAt":"2026-12-08T12:30:17.816Z","createdAt":"2026-12-08T12:30:17.816Z","deletedAt":null}}
