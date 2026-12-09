@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Beatrice Berge","cardNum":4006549961481111,"expMonth":1,"expYear":2096,"UserId":24,"updatedAt":"2026-12-09T13:50:08.297Z","createdAt":"2026-12-09T13:50:08.297Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Frances Okuneva","cardNum":4216224062661111,"expMonth":9,"expYear":2091,"UserId":22,"updatedAt":"2026-12-09T13:50:41.773Z","createdAt":"2026-12-09T13:50:41.773Z"}}

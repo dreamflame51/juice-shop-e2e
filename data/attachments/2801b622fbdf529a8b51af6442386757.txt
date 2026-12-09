@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Sheri Spinka","mobileNum":8751378837,"zipCode":"77359","streetAddress":"879 Connelly Ferry","city":"Deshawnside","state":"New Jersey","country":"Sao Tome and Principe","UserId":22,"updatedAt":"2026-12-09T13:50:41.761Z","createdAt":"2026-12-09T13:50:41.761Z"}}

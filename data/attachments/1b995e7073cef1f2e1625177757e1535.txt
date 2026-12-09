@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Alejandro Price","cardNum":4121197708331111,"expMonth":3,"expYear":2086,"UserId":28,"updatedAt":"2026-12-09T13:50:27.797Z","createdAt":"2026-12-09T13:50:27.797Z"}}

@@ -1,0 +1,2 @@
+200 http://localhost:3000/rest/basket/8/checkout
+{"orderConfirmation":"e4cb-47f0eb3ea7aaf4f6"}

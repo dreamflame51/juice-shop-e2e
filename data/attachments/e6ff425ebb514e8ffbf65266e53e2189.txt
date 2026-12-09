@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Clay Bernhard","mobileNum":6789080206,"zipCode":"99862","streetAddress":"95765 Margarete Mews","city":"Weimanntown","state":"Hawaii","country":"Germany","UserId":25,"updatedAt":"2026-12-09T13:50:08.282Z","createdAt":"2026-12-09T13:50:08.282Z"}}

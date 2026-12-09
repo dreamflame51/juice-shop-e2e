@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Karen Wolff","mobileNum":2906266343,"zipCode":"14754","streetAddress":"7867 Johns Hills","city":"South Lelandberg","state":"Alabama","country":"Vanuatu","UserId":28,"updatedAt":"2026-12-09T13:50:27.787Z","createdAt":"2026-12-09T13:50:27.787Z"}}

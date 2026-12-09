@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Dr. Shari Romaguera I","mobileNum":4045316297,"zipCode":"30813","streetAddress":"1053 Linda Bridge","city":"East Everetteland","state":"Colorado","country":"Svalbard & Jan Mayen Islands","UserId":24,"updatedAt":"2026-12-09T13:50:08.288Z","createdAt":"2026-12-09T13:50:08.288Z"}}
