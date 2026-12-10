@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"summer.doyle.m578jv9c@e2e.test","updatedAt":"2026-12-10T16:03:52.474Z","createdAt":"2026-12-10T16:03:52.474Z","deletedAt":null}}

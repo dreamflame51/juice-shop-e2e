@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Erick Senger","mobileNum":1093272048,"zipCode":"04275","streetAddress":"1174 Cromwell Road","city":"Fort Carterbury","state":"California","country":"Benin","UserId":22,"updatedAt":"2026-12-10T16:03:53.172Z","createdAt":"2026-12-10T16:03:53.172Z"}}

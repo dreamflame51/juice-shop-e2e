@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Samantha Konopelski","mobileNum":5572772774,"zipCode":"38175","streetAddress":"316 Ullrich Heights","city":"Runolfssonchester","state":"Idaho","country":"Lebanon","UserId":24,"updatedAt":"2026-12-10T16:03:51.258Z","createdAt":"2026-12-10T16:03:51.258Z"}}

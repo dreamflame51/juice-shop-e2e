@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Bruce Reilly","mobileNum":6502366332,"zipCode":"92064","streetAddress":"8863 Spruce Street","city":"North Beatrice","state":"Colorado","country":"Bonaire, Sint Eustatius and Saba","UserId":25,"updatedAt":"2026-12-10T16:03:51.277Z","createdAt":"2026-12-10T16:03:51.277Z"}}
