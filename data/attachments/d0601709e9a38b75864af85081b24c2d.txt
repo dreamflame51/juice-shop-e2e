@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Miriam Cremin","mobileNum":6537384122,"zipCode":"62583","streetAddress":"313 Henriette Junction","city":"Fort Mckennafurt","state":"Nevada","country":"Papua New Guinea","UserId":28,"updatedAt":"2026-12-11T17:15:58.114Z","createdAt":"2026-12-11T17:15:58.114Z"}}

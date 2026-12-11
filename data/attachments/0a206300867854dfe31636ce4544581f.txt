@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Pat Sporer","mobileNum":2871257577,"zipCode":"46359","streetAddress":"80066 Collier Falls","city":"North Dawn","state":"Michigan","country":"Dominican Republic","UserId":22,"updatedAt":"2026-12-11T17:16:10.137Z","createdAt":"2026-12-11T17:16:10.137Z"}}

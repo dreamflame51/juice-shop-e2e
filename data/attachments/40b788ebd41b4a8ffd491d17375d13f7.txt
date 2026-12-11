@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Daryl Dach","cardNum":4198506035211111,"expMonth":5,"expYear":2085,"UserId":25,"updatedAt":"2026-12-11T17:16:09.283Z","createdAt":"2026-12-11T17:16:09.283Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Floyd Rodriguez-West","mobileNum":3286977096,"zipCode":"25815","streetAddress":"64085 The Oaks","city":"Considineworth","state":"Minnesota","country":"Angola","UserId":25,"updatedAt":"2026-12-11T17:16:09.267Z","createdAt":"2026-12-11T17:16:09.267Z"}}

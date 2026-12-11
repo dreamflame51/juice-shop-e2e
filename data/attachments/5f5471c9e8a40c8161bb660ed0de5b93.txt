@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":28,"email":"camylle_watsica15.ee3y2lap@e2e.test","updatedAt":"2026-12-11T17:15:58.030Z","createdAt":"2026-12-11T17:15:58.030Z","deletedAt":null}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Lowell Gibson","cardNum":4850663126661111,"expMonth":2,"expYear":2098,"UserId":28,"updatedAt":"2026-12-11T17:15:58.122Z","createdAt":"2026-12-11T17:15:58.122Z"}}

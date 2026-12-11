@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Kellie O'Conner Jr.","mobileNum":5787585713,"zipCode":"24671","streetAddress":"2796 Megane Forks","city":"North Garnet","state":"Vermont","country":"Liechtenstein","UserId":24,"updatedAt":"2026-12-11T17:16:09.213Z","createdAt":"2026-12-11T17:16:09.213Z"}}
