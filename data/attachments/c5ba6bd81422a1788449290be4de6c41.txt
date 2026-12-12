@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Dr. Bruce Bergstrom","cardNum":4006111469581111,"expMonth":11,"expYear":2096,"UserId":28,"updatedAt":"2026-12-12T16:10:26.619Z","createdAt":"2026-12-12T16:10:26.619Z"}}

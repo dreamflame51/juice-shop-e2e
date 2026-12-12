@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Terrance Schmitt","mobileNum":9988422737,"zipCode":"64401","streetAddress":"915 Monroe Bypass","city":"Hettingerfield","state":"Colorado","country":"Morocco","UserId":28,"updatedAt":"2026-12-12T16:10:26.614Z","createdAt":"2026-12-12T16:10:26.614Z"}}
