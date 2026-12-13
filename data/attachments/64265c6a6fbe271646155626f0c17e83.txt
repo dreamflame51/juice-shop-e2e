@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Guillermo Strosin","mobileNum":6140325247,"zipCode":"20158","streetAddress":"717 Green Lane","city":"Kendale Lakes","state":"Maine","country":"New Zealand","UserId":25,"updatedAt":"2026-12-13T15:08:54.310Z","createdAt":"2026-12-13T15:08:54.310Z"}}

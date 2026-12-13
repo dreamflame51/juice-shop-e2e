@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":26,"email":"maverick_gutkowski50.bdriqfwj@e2e.test","updatedAt":"2026-12-13T15:09:06.700Z","createdAt":"2026-12-13T15:09:06.700Z","deletedAt":null}}

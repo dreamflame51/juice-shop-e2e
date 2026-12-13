@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Melanie Bogisich","mobileNum":7445485524,"zipCode":"29575","streetAddress":"9479 Doyle Mills","city":"North Janessa","state":"North Carolina","country":"Romania","UserId":24,"updatedAt":"2026-12-13T15:08:54.304Z","createdAt":"2026-12-13T15:08:54.304Z"}}

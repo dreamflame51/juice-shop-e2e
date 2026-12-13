@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Micheal Blick","mobileNum":5695357520,"zipCode":"59543","streetAddress":"6087 Rodriguez Views","city":"Sydnietown","state":"Hawaii","country":"Barbados","UserId":22,"updatedAt":"2026-12-13T15:09:05.302Z","createdAt":"2026-12-13T15:09:05.302Z"}}
