@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Ed Bednar","mobileNum":5850477792,"zipCode":"96079","streetAddress":"753 Schmeler Lakes","city":"South Ronny","state":"Maine","country":"El Salvador","UserId":22,"updatedAt":"2026-12-14T16:29:02.260Z","createdAt":"2026-12-14T16:29:02.260Z"}}

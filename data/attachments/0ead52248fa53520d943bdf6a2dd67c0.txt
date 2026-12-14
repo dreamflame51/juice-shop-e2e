@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Chris Jaskolski","mobileNum":9694950997,"zipCode":"12963","streetAddress":"325 Brakus Island","city":"North Hershel","state":"Nebraska","country":"Tajikistan","UserId":25,"updatedAt":"2026-12-14T16:29:09.584Z","createdAt":"2026-12-14T16:29:09.584Z"}}

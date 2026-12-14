@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":27,"email":"laurel_macgyver8.mh3yheud@e2e.test","updatedAt":"2026-12-14T16:29:11.970Z","createdAt":"2026-12-14T16:29:11.970Z","deletedAt":null}}

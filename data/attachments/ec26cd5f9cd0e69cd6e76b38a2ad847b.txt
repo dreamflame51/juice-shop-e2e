@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Julia Veum","mobileNum":3179124387,"zipCode":"90607","streetAddress":"7851 E Broadway","city":"Lee's Summit","state":"Missouri","country":"Monaco","UserId":28,"updatedAt":"2026-12-14T16:29:12.107Z","createdAt":"2026-12-14T16:29:12.107Z"}}

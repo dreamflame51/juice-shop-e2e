@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Jacob Christiansen","mobileNum":1354017563,"zipCode":"71260","streetAddress":"285 Ericka Oval","city":"Wilburnbury","state":"North Carolina","country":"Virgin Islands, British","UserId":24,"updatedAt":"2026-12-14T16:29:09.633Z","createdAt":"2026-12-14T16:29:09.633Z"}}
