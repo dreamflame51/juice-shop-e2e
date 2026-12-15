@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Ellen Beer","mobileNum":8810141768,"zipCode":"28626","streetAddress":"3956 Russell Street","city":"North Haylieshire","state":"Colorado","country":"Trinidad and Tobago","UserId":25,"updatedAt":"2026-12-15T20:57:01.163Z","createdAt":"2026-12-15T20:57:01.163Z"}}

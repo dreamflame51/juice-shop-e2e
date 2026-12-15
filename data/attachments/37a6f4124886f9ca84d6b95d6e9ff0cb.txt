@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Henrietta Bernier","cardNum":4244442970431111,"expMonth":6,"expYear":2096,"UserId":24,"updatedAt":"2026-12-15T20:57:01.212Z","createdAt":"2026-12-15T20:57:01.212Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Carol Cassin","mobileNum":2377791558,"zipCode":"62396","streetAddress":"382 Hilll Plain","city":"Casa Grande","state":"Florida","country":"Tuvalu","UserId":28,"updatedAt":"2026-12-15T20:57:14.953Z","createdAt":"2026-12-15T20:57:14.953Z"}}

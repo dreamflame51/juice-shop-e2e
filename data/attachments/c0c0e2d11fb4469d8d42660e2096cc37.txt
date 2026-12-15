@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Bruce Gulgowski","cardNum":4912558689471111,"expMonth":2,"expYear":2083,"UserId":22,"updatedAt":"2026-12-15T20:57:37.921Z","createdAt":"2026-12-15T20:57:37.921Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Stacey Bruen","mobileNum":5032679148,"zipCode":"95998","streetAddress":"45295 Crescent Road","city":"Margaritaburgh","state":"Louisiana","country":"Liberia","UserId":24,"updatedAt":"2026-12-15T20:57:01.201Z","createdAt":"2026-12-15T20:57:01.201Z"}}
