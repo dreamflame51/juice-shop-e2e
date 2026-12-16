@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Gabriel Metz","mobileNum":3086418660,"zipCode":"11058","streetAddress":"26343 Leuschke Falls","city":"Hamillcester","state":"Kentucky","country":"Heard Island and McDonald Islands","UserId":24,"updatedAt":"2026-12-16T12:57:10.106Z","createdAt":"2026-12-16T12:57:10.106Z"}}

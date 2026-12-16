@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Janice Carroll DDS","cardNum":4972078851421111,"expMonth":3,"expYear":2095,"UserId":24,"updatedAt":"2026-12-16T12:57:10.112Z","createdAt":"2026-12-16T12:57:10.112Z"}}

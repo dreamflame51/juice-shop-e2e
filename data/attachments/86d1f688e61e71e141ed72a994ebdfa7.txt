@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Kendra Kunde-Yundt","mobileNum":6066717938,"zipCode":"11903","streetAddress":"535 E 6th Street","city":"Cleobury","state":"Hawaii","country":"Cape Verde","UserId":22,"updatedAt":"2026-12-16T12:57:30.530Z","createdAt":"2026-12-16T12:57:30.530Z"}}

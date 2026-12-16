@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Merle Runolfsdottir","mobileNum":5805160649,"zipCode":"64460","streetAddress":"634 Dare Expressway","city":"Lake Hazelland","state":"Arkansas","country":"Sierra Leone","UserId":28,"updatedAt":"2026-12-16T12:57:21.933Z","createdAt":"2026-12-16T12:57:21.933Z"}}

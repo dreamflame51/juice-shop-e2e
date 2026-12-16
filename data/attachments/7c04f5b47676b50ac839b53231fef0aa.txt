@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Iris Zieme","cardNum":4360700634091111,"expMonth":1,"expYear":2095,"UserId":22,"updatedAt":"2026-12-16T12:57:30.561Z","createdAt":"2026-12-16T12:57:30.561Z"}}
