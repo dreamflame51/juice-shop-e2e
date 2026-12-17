@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Betsy Botsford","mobileNum":1664276498,"zipCode":"84805","streetAddress":"36052 Angelina Shores","city":"South Cicerofurt","state":"Iowa","country":"Peru","UserId":24,"updatedAt":"2026-12-17T07:52:33.158Z","createdAt":"2026-12-17T07:52:33.158Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Beth Torphy","mobileNum":2061358015,"zipCode":"43805","streetAddress":"42940 Kathleen Unions","city":"Olympia","state":"New Hampshire","country":"Mali","UserId":28,"updatedAt":"2026-12-17T07:52:10.753Z","createdAt":"2026-12-17T07:52:10.753Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Brenda Hansen","mobileNum":2515655670,"zipCode":"56461","streetAddress":"2177 Littel Fork","city":"Faecester","state":"Maine","country":"Venezuela","UserId":25,"updatedAt":"2026-12-17T07:52:33.166Z","createdAt":"2026-12-17T07:52:33.166Z"}}
