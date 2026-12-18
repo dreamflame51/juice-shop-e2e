@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Tonya Stokes II","mobileNum":8361613350,"zipCode":"92098","streetAddress":"583 Ben Harbors","city":"Wuckertberg","state":"Maine","country":"Bangladesh","UserId":28,"updatedAt":"2026-12-18T07:26:40.880Z","createdAt":"2026-12-18T07:26:40.880Z"}}

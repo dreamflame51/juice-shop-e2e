@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Tracy Robel","mobileNum":5790943037,"zipCode":"22049","streetAddress":"491 Post Road","city":"Destanyfield","state":"Missouri","country":"Brunei Darussalam","UserId":24,"updatedAt":"2026-12-18T07:26:58.527Z","createdAt":"2026-12-18T07:26:58.527Z"}}

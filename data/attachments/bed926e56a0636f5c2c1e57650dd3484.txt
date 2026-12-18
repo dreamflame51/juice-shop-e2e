@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"talia_stark.n8zooq0v@e2e.test","updatedAt":"2026-12-18T07:26:58.247Z","createdAt":"2026-12-18T07:26:58.247Z","deletedAt":null}}

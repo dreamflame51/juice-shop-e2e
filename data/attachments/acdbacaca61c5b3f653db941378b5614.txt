@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Kurt Grant","mobileNum":4296062413,"zipCode":"03845","streetAddress":"425 Hudson Junction","city":"Windlershire","state":"Delaware","country":"South Sudan","UserId":25,"updatedAt":"2026-12-18T07:26:58.545Z","createdAt":"2026-12-18T07:26:58.545Z"}}

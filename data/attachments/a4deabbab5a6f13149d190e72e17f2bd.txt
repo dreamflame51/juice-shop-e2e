@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Adrienne Anderson","mobileNum":1792584143,"zipCode":"12896","streetAddress":"89225 W Maple Street","city":"Rosannaport","state":"Maine","country":"Ukraine","UserId":22,"updatedAt":"2026-12-18T07:26:53.578Z","createdAt":"2026-12-18T07:26:53.578Z"}}
