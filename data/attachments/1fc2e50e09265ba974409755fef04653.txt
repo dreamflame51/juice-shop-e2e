@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Mr. Cornelius Wisoky","mobileNum":4232612174,"zipCode":"07750","streetAddress":"536 E Center Street","city":"Austin","state":"South Dakota","country":"Turks and Caicos Islands","UserId":24,"updatedAt":"2026-12-19T07:07:46.007Z","createdAt":"2026-12-19T07:07:46.007Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Miss Jo Boehm","mobileNum":180155007,"zipCode":"07026","streetAddress":"33132 Baumbach Meadows","city":"Jastview","state":"California","country":"New Caledonia","UserId":25,"updatedAt":"2026-12-19T07:07:45.972Z","createdAt":"2026-12-19T07:07:45.972Z"}}

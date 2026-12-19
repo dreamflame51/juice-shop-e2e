@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Opal Denesik-Orn","mobileNum":3988070294,"zipCode":"07889","streetAddress":"3783 Marcia Summit","city":"North Johanchester","state":"Tennessee","country":"Equatorial Guinea","UserId":22,"updatedAt":"2026-12-19T07:08:29.794Z","createdAt":"2026-12-19T07:08:29.794Z"}}
