@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"gerard_borer.ilmgtgh4@e2e.test","updatedAt":"2026-12-20T07:15:48.582Z","createdAt":"2026-12-20T07:15:48.582Z","deletedAt":null}}

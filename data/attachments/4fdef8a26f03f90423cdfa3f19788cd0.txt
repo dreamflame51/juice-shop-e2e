@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Doreen Gutmann","mobileNum":4274719271,"zipCode":"88968","streetAddress":"38492 Doyle Light","city":"Cristview","state":"New York","country":"Taiwan","UserId":23,"updatedAt":"2026-12-20T07:15:49.939Z","createdAt":"2026-12-20T07:15:49.939Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":29,"email":"claude_ondricka57.tmfmmsyt@e2e.test","updatedAt":"2026-12-20T07:15:31.931Z","createdAt":"2026-12-20T07:15:31.931Z","deletedAt":null}}

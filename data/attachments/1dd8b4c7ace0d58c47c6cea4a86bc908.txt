@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Franklin Abbott Sr.","mobileNum":626614460,"zipCode":"19463","streetAddress":"410 Feil Lake","city":"Charleneshire","state":"Oregon","country":"British Indian Ocean Territory (Chagos Archipelago)","UserId":25,"updatedAt":"2026-12-20T07:16:12.108Z","createdAt":"2026-12-20T07:16:12.108Z"}}

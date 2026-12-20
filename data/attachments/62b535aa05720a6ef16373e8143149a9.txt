@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":24,"email":"eleanore.kulas.9kkub9mq@e2e.test","updatedAt":"2026-12-20T07:15:31.337Z","createdAt":"2026-12-20T07:15:31.337Z","deletedAt":null}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Duane Ortiz","mobileNum":7088358255,"zipCode":"71410","streetAddress":"4988 Moore Trace","city":"East Leopold","state":"Maryland","country":"Saint Barthelemy","UserId":27,"updatedAt":"2026-12-20T07:15:31.593Z","createdAt":"2026-12-20T07:15:31.593Z"}}
