@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"elroy_grimes42.gdx3hylr@e2e.test","updatedAt":"2026-12-21T08:00:05.844Z","createdAt":"2026-12-21T08:00:05.844Z","deletedAt":null}}

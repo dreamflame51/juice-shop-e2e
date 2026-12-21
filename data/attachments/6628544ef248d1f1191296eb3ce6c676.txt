@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":29,"email":"hollie_harber7.m4bznct9@e2e.test","updatedAt":"2026-12-21T08:00:33.001Z","createdAt":"2026-12-21T08:00:33.001Z","deletedAt":null}}

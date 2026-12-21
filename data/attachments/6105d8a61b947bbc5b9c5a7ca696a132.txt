@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Sean Bergstrom","mobileNum":9944421221,"zipCode":"91907","streetAddress":"675 Hackett Avenue","city":"Ryanboro","state":"North Dakota","country":"Georgia","UserId":25,"updatedAt":"2026-12-21T08:00:35.016Z","createdAt":"2026-12-21T08:00:35.016Z"}}

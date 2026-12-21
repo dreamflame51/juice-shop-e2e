@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Emma Purdy","mobileNum":7160438855,"zipCode":"33284","streetAddress":"605 E Church Street","city":"New Eulahshire","state":"Kansas","country":"Saint Barthelemy","UserId":22,"updatedAt":"2026-12-21T08:00:30.614Z","createdAt":"2026-12-21T08:00:30.614Z"}}

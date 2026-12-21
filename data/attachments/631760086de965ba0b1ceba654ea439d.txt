@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Brandi McLaughlin","mobileNum":4510100967,"zipCode":"21685","streetAddress":"9297 Heather Close","city":"Lake Jadonfield","state":"Wyoming","country":"Spain","UserId":24,"updatedAt":"2026-12-21T08:00:35.007Z","createdAt":"2026-12-21T08:00:35.007Z"}}
