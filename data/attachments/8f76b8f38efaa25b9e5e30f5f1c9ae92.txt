@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Stacey Heaney-Luettgen","mobileNum":3688932910,"zipCode":"15573","streetAddress":"88664 Christina Court","city":"Broken Arrow","state":"Arkansas","country":"Denmark","UserId":25,"updatedAt":"2026-12-22T08:07:22.405Z","createdAt":"2026-12-22T08:07:22.405Z"}}

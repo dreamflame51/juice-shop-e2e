@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Erin Treutel","mobileNum":5818871409,"zipCode":"23878","streetAddress":"48533 Rohan Pine","city":"Toms River","state":"California","country":"Mozambique","UserId":23,"updatedAt":"2026-12-22T08:07:15.698Z","createdAt":"2026-12-22T08:07:15.698Z"}}

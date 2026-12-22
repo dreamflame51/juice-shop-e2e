@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Edna Fadel V","cardNum":4999893078481111,"expMonth":9,"expYear":2084,"UserId":24,"updatedAt":"2026-12-22T08:07:22.409Z","createdAt":"2026-12-22T08:07:22.409Z"}}
