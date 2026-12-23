@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"David Gleichner DDS","cardNum":4395275910891111,"expMonth":5,"expYear":2081,"UserId":24,"updatedAt":"2026-12-23T07:59:17.043Z","createdAt":"2026-12-23T07:59:17.043Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Sheri Parker","mobileNum":8481381857,"zipCode":"46551","streetAddress":"366 Heather Circle","city":"Port Beth","state":"Massachusetts","country":"Chad","UserId":22,"updatedAt":"2026-12-23T07:59:02.832Z","createdAt":"2026-12-23T07:59:02.832Z"}}

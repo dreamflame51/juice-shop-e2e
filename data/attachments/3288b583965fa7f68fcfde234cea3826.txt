@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Emily Hickle","mobileNum":2016838574,"zipCode":"90530","streetAddress":"802 Schmeler Mountains","city":"New Rosellahaven","state":"Tennessee","country":"Palestine","UserId":25,"updatedAt":"2026-12-23T07:59:16.975Z","createdAt":"2026-12-23T07:59:16.975Z"}}

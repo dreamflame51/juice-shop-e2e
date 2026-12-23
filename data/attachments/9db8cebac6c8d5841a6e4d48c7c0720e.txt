@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Mercedes Beahan","cardNum":4751615723331111,"expMonth":10,"expYear":2090,"UserId":22,"updatedAt":"2026-12-23T07:59:02.874Z","createdAt":"2026-12-23T07:59:02.874Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Florence Crist","mobileNum":49835103,"zipCode":"25964","streetAddress":"11636 Rolfson Field","city":"Kutchstead","state":"Maine","country":"Saint Pierre and Miquelon","UserId":24,"updatedAt":"2026-12-23T07:59:17.027Z","createdAt":"2026-12-23T07:59:17.027Z"}}

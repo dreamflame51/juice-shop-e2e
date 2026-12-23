@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Ronnie Koelpin","cardNum":4850637377801111,"expMonth":3,"expYear":2082,"UserId":28,"updatedAt":"2026-12-23T07:58:42.427Z","createdAt":"2026-12-23T07:58:42.427Z"}}

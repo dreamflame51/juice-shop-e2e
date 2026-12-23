@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Dwight Greenfelder","mobileNum":9875872196,"zipCode":"24979","streetAddress":"59017 Lue Overpass","city":"East Treyview","state":"Mississippi","country":"Burundi","UserId":28,"updatedAt":"2026-12-23T07:58:42.419Z","createdAt":"2026-12-23T07:58:42.419Z"}}

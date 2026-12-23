@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Elaine Collins","cardNum":4458711679811111,"expMonth":9,"expYear":2085,"UserId":25,"updatedAt":"2026-12-23T07:59:16.984Z","createdAt":"2026-12-23T07:59:16.984Z"}}
