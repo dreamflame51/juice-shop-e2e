@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Reginald Treutel","mobileNum":1915560798,"zipCode":"89225","streetAddress":"886 Gladstone Road","city":"Streichfurt","state":"Texas","country":"Bhutan","UserId":24,"updatedAt":"2026-12-24T07:59:00.421Z","createdAt":"2026-12-24T07:59:00.421Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Henry Daniel","mobileNum":826451979,"zipCode":"94622","streetAddress":"78084 Powlowski Hills","city":"Delray Beach","state":"Kentucky","country":"Iran","UserId":28,"updatedAt":"2026-12-24T08:16:14.353Z","createdAt":"2026-12-24T08:16:14.353Z"}}
