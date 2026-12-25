@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Paulette Hand","mobileNum":286173849,"zipCode":"32796","streetAddress":"807 S Market Street","city":"Lake Ulises","state":"Alaska","country":"Netherlands","UserId":28,"updatedAt":"2026-12-25T08:15:46.906Z","createdAt":"2026-12-25T08:15:46.906Z"}}

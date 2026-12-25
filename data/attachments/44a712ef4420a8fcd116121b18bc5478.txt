@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Rolando Ullrich","mobileNum":9238691219,"zipCode":"46981","streetAddress":"33401 N Union Street","city":"Coconut Creek","state":"Alaska","country":"Aruba","UserId":23,"updatedAt":"2026-12-25T08:16:27.808Z","createdAt":"2026-12-25T08:16:27.808Z"}}

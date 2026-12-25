@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Kathryn Lockman V","mobileNum":3498733648,"zipCode":"22787","streetAddress":"71302 S Washington Street","city":"Cathrineborough","state":"Massachusetts","country":"Spain","UserId":24,"updatedAt":"2026-12-25T08:21:16.081Z","createdAt":"2026-12-25T08:21:16.081Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"deron_douglas.nrz4hwot@e2e.test","updatedAt":"2026-12-25T08:15:51.255Z","createdAt":"2026-12-25T08:15:51.255Z","deletedAt":null}}
