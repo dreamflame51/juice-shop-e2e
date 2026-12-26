@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Dr. Amos Shields","mobileNum":9548356317,"zipCode":"55804","streetAddress":"7148 Tremblay Place","city":"Marleychester","state":"Kentucky","country":"Morocco","UserId":23,"updatedAt":"2026-12-26T07:55:18.818Z","createdAt":"2026-12-26T07:55:18.818Z"}}

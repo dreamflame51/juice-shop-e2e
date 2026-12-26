@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Valerie Leannon","mobileNum":7700280437,"zipCode":"01219","streetAddress":"512 Vance Canyon","city":"Reillyfort","state":"Massachusetts","country":"Algeria","UserId":28,"updatedAt":"2026-12-26T07:55:29.815Z","createdAt":"2026-12-26T07:55:29.815Z"}}

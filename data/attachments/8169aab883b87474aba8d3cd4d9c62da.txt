@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":25,"email":"daphne75.ehy1v8oe@e2e.test","updatedAt":"2026-12-26T07:57:06.141Z","createdAt":"2026-12-26T07:57:06.141Z","deletedAt":null}}

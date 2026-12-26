@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Kenny Carroll DVM","cardNum":4721126443751111,"expMonth":6,"expYear":2089,"UserId":28,"updatedAt":"2026-12-26T07:55:29.822Z","createdAt":"2026-12-26T07:55:29.822Z"}}

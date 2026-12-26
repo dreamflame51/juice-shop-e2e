@@ -1,0 +1,9 @@
+{
+  "email": "fletcher.mcclure7.lan4luk1@e2e.test",
+  "password": "Pa55w0rd!e2e",
+  "passwordRepeat": "Pa55w0rd!e2e",
+  "securityQuestion": {
+    "id": 1
+  },
+  "securityAnswer": "Finn"
+}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Rosie Ullrich I","mobileNum":4277208465,"zipCode":"10497","streetAddress":"25627 Elm Close","city":"Lakinview","state":"Tennessee","country":"Slovenia","UserId":25,"updatedAt":"2026-12-26T07:57:06.232Z","createdAt":"2026-12-26T07:57:06.232Z"}}
