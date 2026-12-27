@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Lawrence Aufderhar","mobileNum":8587326144,"zipCode":"17417","streetAddress":"6553 Weston Estates","city":"Fort Laverna","state":"Montana","country":"Mali","UserId":22,"updatedAt":"2026-12-27T07:55:20.447Z","createdAt":"2026-12-27T07:55:20.447Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Marcia Connelly","mobileNum":3618835920,"zipCode":"89727","streetAddress":"9189 Dulce Unions","city":"West Viviennefort","state":"Minnesota","country":"Belize","UserId":25,"updatedAt":"2026-12-27T07:55:10.145Z","createdAt":"2026-12-27T07:55:10.145Z"}}

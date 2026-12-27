@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Austin Monahan","mobileNum":8343711,"zipCode":"80677","streetAddress":"955 Volkman Mill","city":"Pierreburgh","state":"Arizona","country":"Guyana","UserId":24,"updatedAt":"2026-12-27T07:55:10.138Z","createdAt":"2026-12-27T07:55:10.138Z"}}

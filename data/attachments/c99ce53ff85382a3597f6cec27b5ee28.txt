@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Felipe Von","mobileNum":4778035462,"zipCode":"23795","streetAddress":"7743 Martin Luther King Drive","city":"North Leilahaven","state":"Delaware","country":"Seychelles","UserId":27,"updatedAt":"2026-12-27T07:55:38.274Z","createdAt":"2026-12-27T07:55:38.274Z"}}
