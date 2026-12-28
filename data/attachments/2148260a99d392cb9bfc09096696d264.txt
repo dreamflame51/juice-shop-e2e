@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Nina Hills","mobileNum":1150259914,"zipCode":"40207","streetAddress":"9935 Howard Road","city":"Quigleyshire","state":"Nevada","country":"United States Minor Outlying Islands","UserId":28,"updatedAt":"2026-12-28T09:03:20.946Z","createdAt":"2026-12-28T09:03:20.946Z"}}

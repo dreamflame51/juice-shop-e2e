@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Ignacio Ortiz","mobileNum":5924393659,"zipCode":"77568","streetAddress":"971 Kulas Squares","city":"West Tillman","state":"West Virginia","country":"Comoros","UserId":24,"updatedAt":"2026-12-28T08:57:09.723Z","createdAt":"2026-12-28T08:57:09.723Z"}}

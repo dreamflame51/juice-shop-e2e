@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Jason Marvin","mobileNum":1830558096,"zipCode":"73254","streetAddress":"36750 Stanton Station","city":"Port Clovisshire","state":"Nebraska","country":"Kiribati","UserId":25,"updatedAt":"2026-12-28T08:57:09.672Z","createdAt":"2026-12-28T08:57:09.672Z"}}
