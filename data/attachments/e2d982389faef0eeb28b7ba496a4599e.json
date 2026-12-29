@@ -1,0 +1,9 @@
+{
+  "email": "rebeka_will.vd2gqszy@e2e.test",
+  "password": "Pa55w0rd!e2e",
+  "passwordRepeat": "Pa55w0rd!e2e",
+  "securityQuestion": {
+    "id": 1
+  },
+  "securityAnswer": "Bella"
+}

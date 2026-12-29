@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Catherine Rogahn I","mobileNum":4857440377,"zipCode":"05108","streetAddress":"706 Sipes Path","city":"East Jeffrey","state":"Pennsylvania","country":"Cyprus","UserId":28,"updatedAt":"2026-12-29T08:54:59.916Z","createdAt":"2026-12-29T08:54:59.916Z"}}

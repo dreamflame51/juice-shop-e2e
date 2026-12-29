@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Danny Kovacek","cardNum":4464915780851111,"expMonth":9,"expYear":2095,"UserId":24,"updatedAt":"2026-12-29T08:54:58.918Z","createdAt":"2026-12-29T08:54:58.918Z"}}

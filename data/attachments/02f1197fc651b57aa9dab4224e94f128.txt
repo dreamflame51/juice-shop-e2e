@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Doris Runolfsdottir","mobileNum":5595038149,"zipCode":"23911","streetAddress":"1441 E Union Street","city":"Hagenescester","state":"Washington","country":"Anguilla","UserId":24,"updatedAt":"2026-12-29T08:54:58.911Z","createdAt":"2026-12-29T08:54:58.911Z"}}

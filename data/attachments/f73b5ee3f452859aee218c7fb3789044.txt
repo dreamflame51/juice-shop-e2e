@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Muriel Turcotte","mobileNum":1245840499,"zipCode":"20264","streetAddress":"789 Hosea Cove","city":"Akron","state":"Texas","country":"Holy See (Vatican City State)","UserId":25,"updatedAt":"2026-12-29T08:54:58.926Z","createdAt":"2026-12-29T08:54:58.926Z"}}

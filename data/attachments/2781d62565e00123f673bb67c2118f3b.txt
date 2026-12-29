@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Phil Medhurst","cardNum":4959857278251111,"expMonth":9,"expYear":2095,"UserId":28,"updatedAt":"2026-12-29T08:54:59.926Z","createdAt":"2026-12-29T08:54:59.926Z"}}
