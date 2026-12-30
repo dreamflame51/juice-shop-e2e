@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Veronica Weissnat","mobileNum":461460651,"zipCode":"19946","streetAddress":"333 Keebler Fields","city":"South Mayville","state":"Michigan","country":"Lao People's Democratic Republic","UserId":28,"updatedAt":"2026-12-30T08:46:33.398Z","createdAt":"2026-12-30T08:46:33.398Z"}}

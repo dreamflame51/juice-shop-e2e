@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Willard Borer","cardNum":4194903505731111,"expMonth":5,"expYear":2092,"UserId":25,"updatedAt":"2026-12-30T08:46:36.970Z","createdAt":"2026-12-30T08:46:36.970Z"}}

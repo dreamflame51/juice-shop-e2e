@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Dr. Leroy Gleason","mobileNum":6122120731,"zipCode":"55170","streetAddress":"2115 Beech Drive","city":"Funkberg","state":"Nevada","country":"Philippines","UserId":25,"updatedAt":"2026-12-30T08:46:36.963Z","createdAt":"2026-12-30T08:46:36.963Z"}}

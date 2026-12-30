@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Judy Howell","mobileNum":7360384935,"zipCode":"14529","streetAddress":"483 Main Street","city":"Kolbyshire","state":"Minnesota","country":"Faroe Islands","UserId":23,"updatedAt":"2026-12-30T08:46:42.471Z","createdAt":"2026-12-30T08:46:42.471Z"}}

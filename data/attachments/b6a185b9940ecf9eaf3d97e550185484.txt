@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Ismael Morar","mobileNum":9146838014,"zipCode":"72561","streetAddress":"607 Mike Fork","city":"Eagan","state":"New Mexico","country":"Cameroon","UserId":24,"updatedAt":"2026-12-30T08:46:36.938Z","createdAt":"2026-12-30T08:46:36.938Z"}}
