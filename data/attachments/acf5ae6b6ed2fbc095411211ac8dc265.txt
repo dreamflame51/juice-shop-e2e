@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":7,"fullName":"Theodore Feeney DVM","cardNum":4705518507341111,"expMonth":4,"expYear":2095,"UserId":22,"updatedAt":"2026-12-31T08:43:17.976Z","createdAt":"2026-12-31T08:43:17.976Z"}}

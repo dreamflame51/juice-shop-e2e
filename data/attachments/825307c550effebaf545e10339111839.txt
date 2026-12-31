@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Dr. Jack Kuvalis","mobileNum":8192338102,"zipCode":"63644","streetAddress":"61425 Demetris Glen","city":"West Elijahtown","state":"Pennsylvania","country":"Sri Lanka","UserId":28,"updatedAt":"2026-12-31T08:42:51.568Z","createdAt":"2026-12-31T08:42:51.568Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":22,"email":"adolf_schroeder63.oywehecd@e2e.test","updatedAt":"2026-12-31T08:43:16.488Z","createdAt":"2026-12-31T08:43:16.488Z","deletedAt":null}}

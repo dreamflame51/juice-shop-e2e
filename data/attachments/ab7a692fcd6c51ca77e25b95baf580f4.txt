@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Horace Emmerich-Armstrong IV","mobileNum":6276115457,"zipCode":"77726","streetAddress":"279 Robel Trafficway","city":"Bricemouth","state":"New Jersey","country":"Serbia","UserId":22,"updatedAt":"2026-12-31T08:43:17.959Z","createdAt":"2026-12-31T08:43:17.959Z"}}

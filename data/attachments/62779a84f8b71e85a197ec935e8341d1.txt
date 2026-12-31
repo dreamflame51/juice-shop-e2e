@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Sheldon Effertz","mobileNum":6862271759,"zipCode":"62804","streetAddress":"7302 Jeff Extension","city":"Fort Marciaworth","state":"Washington","country":"Jordan","UserId":25,"updatedAt":"2026-12-31T08:43:16.086Z","createdAt":"2026-12-31T08:43:16.086Z"}}

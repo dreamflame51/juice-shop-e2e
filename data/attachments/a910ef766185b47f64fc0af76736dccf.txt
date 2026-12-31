@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Jeremy Quigley","mobileNum":5543692668,"zipCode":"04601","streetAddress":"3540 Jessica Shores","city":"West Michale","state":"Maryland","country":"Oman","UserId":24,"updatedAt":"2026-12-31T08:43:16.099Z","createdAt":"2026-12-31T08:43:16.099Z"}}
