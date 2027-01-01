@@ -1,0 +1,2 @@
+200 http://localhost:3000/rest/basket/7
+{"status":"success","data":{"id":7,"coupon":null,"UserId":24,"createdAt":"2027-01-01T08:59:27.834Z","updatedAt":"2027-01-01T08:59:27.834Z","Products":[{"id":1,"name":"Apple Juice (1000ml)","description":"The all-time classic.","price":1.99,"deluxePrice":0.99,"image":"apple_juice.jpg","createdAt":"2027-01-01T08:59:21.515Z","updatedAt":"2027-01-01T08:59:21.515Z","deletedAt":null,"BasketItem":{"ProductId":1,"BasketId":7,"id":9,"quantity":2,"createdAt":"2027-01-01T08:59:27.872Z","updatedAt":"2027-01-01T08:59:27.872Z"}}]}}

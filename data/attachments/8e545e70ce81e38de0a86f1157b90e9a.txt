@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Anthony Veum","cardNum":4767473012881111,"expMonth":3,"expYear":2086,"UserId":24,"updatedAt":"2027-01-01T08:59:27.974Z","createdAt":"2027-01-01T08:59:27.974Z"}}

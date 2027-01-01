@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Israel Quigley","mobileNum":9699119733,"zipCode":"29735","streetAddress":"609 Zulauf Cove","city":"Ann Arbor","state":"New Hampshire","country":"Aland Islands","UserId":25,"updatedAt":"2027-01-01T08:59:27.906Z","createdAt":"2027-01-01T08:59:27.906Z"}}

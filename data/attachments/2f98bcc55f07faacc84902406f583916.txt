@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":25,"email":"taryn.bode27.dn9wjtii@e2e.test","updatedAt":"2027-01-01T08:59:08.300Z","createdAt":"2027-01-01T08:59:08.300Z","deletedAt":null}}

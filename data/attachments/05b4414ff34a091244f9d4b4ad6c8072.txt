@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Fernando Bauch","mobileNum":2063233385,"zipCode":"32869","streetAddress":"7337 Kent Road","city":"Lawrenceburgh","state":"Colorado","country":"Montenegro","UserId":27,"updatedAt":"2027-01-01T08:59:08.432Z","createdAt":"2027-01-01T08:59:08.432Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Larry Hegmann","mobileNum":16077739,"zipCode":"95368","streetAddress":"684 W Broadway","city":"Sadieshire","state":"Nevada","country":"Algeria","UserId":24,"updatedAt":"2027-01-01T08:59:27.958Z","createdAt":"2027-01-01T08:59:27.958Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Alejandro Abbott","mobileNum":929729027,"zipCode":"16978","streetAddress":"67012 Elliott Valley","city":"Crooksborough","state":"West Virginia","country":"Venezuela","UserId":22,"updatedAt":"2027-01-01T08:59:17.897Z","createdAt":"2027-01-01T08:59:17.897Z"}}

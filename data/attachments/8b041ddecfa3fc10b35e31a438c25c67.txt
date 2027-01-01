@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":26,"email":"madonna.pouros40.3djqh0kj@e2e.test","updatedAt":"2027-01-01T08:59:08.306Z","createdAt":"2027-01-01T08:59:08.306Z","deletedAt":null}}
