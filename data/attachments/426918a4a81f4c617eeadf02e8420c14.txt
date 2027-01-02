@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":26,"email":"eunice76.e41q4xwn@e2e.test","updatedAt":"2027-01-02T08:38:24.242Z","createdAt":"2027-01-02T08:38:24.242Z","deletedAt":null}}

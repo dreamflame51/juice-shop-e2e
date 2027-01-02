@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Julius Schneider","mobileNum":8413971916,"zipCode":"06694","streetAddress":"60469 Sanford Avenue","city":"North Marcelleshire","state":"Virginia","country":"Antarctica","UserId":24,"updatedAt":"2027-01-02T08:38:09.094Z","createdAt":"2027-01-02T08:38:09.094Z"}}

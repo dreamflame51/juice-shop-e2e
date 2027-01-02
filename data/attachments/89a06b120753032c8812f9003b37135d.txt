@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Users/
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":23,"email":"immanuel.leuschke.2xzt5ayw@e2e.test","updatedAt":"2027-01-02T08:38:39.496Z","createdAt":"2027-01-02T08:38:39.496Z","deletedAt":null}}

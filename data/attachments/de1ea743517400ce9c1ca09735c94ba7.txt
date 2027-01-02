@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Tonya Braun","mobileNum":5239592228,"zipCode":"84496","streetAddress":"424 W Division Street","city":"Patsychester","state":"North Carolina","country":"Canada","UserId":25,"updatedAt":"2027-01-02T08:38:09.099Z","createdAt":"2027-01-02T08:38:09.099Z"}}

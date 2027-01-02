@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Howard Bruen","mobileNum":104968138,"zipCode":"31924","streetAddress":"70370 Ewald Hills","city":"Maple Grove","state":"Utah","country":"Solomon Islands","UserId":23,"updatedAt":"2027-01-02T08:38:40.819Z","createdAt":"2027-01-02T08:38:40.819Z"}}
